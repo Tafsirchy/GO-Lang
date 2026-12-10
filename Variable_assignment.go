@@ -1,11 +1,11 @@
-// package main
-// import "fmt"
+package main
+import "fmt"
 
 
 
-// func main() {
-// 	var name string
-// 	name = "Tafsir"
+func main() {
+	var name string
+	name = "Tafsir"
 
-// 	fmt.Println(name)
-// }
+	fmt.Println(name)
+}
