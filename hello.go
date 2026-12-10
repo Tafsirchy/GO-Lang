@@ -11,22 +11,6 @@ import "fmt"
 
 
 
-
-// Variable declaration and assignment
-
-// var a int
-// var b int = 10
-// var c = 3
-
-// func main() {
-// 	a = 5
-
-// 	fmt.Println(a)
-// 	fmt.Println(b)
-// 	fmt.Println(c)
-// }
-
-
 // Multiple variable declaration
 
 // func main() {
