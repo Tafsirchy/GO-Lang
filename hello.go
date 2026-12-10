@@ -1,33 +1,8 @@
 package main
 import "fmt"
 
-// Print "Hello World" to the console
+Print "Hello World" to the console
 
-// func main() {
-// 	fmt.Println("This is Tafsir")
-// }
-
-
-
-
-
-
-
-
-
-
-// Multiple constants declaration
-
-// const (
-// 	A int = 11
-// 	B = 13.4
-// 	C = "Tafsir"
-// )
-
-// func main() {
-// 	fmt.Println(A)
-// 	fmt.Println(B)
-// 	fmt.Println(C)
-// }
-
-
+func main() {
+	fmt.Println("This is Tafsir")
+}
