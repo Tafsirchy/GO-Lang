@@ -14,13 +14,7 @@ import "fmt"
 
 
 
-// Untyped constants
 
-// const A = 20 
-
-// func main() {
-// 	fmt.Println(A)
-// }
 
 // Multiple constants declaration
 
