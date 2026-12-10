@@ -9,3 +9,10 @@ func main() {
 }
 
 
+// Type constants
+
+const A int = 10
+
+func main() {
+	fmt.Println(A)
+}
