@@ -1,19 +1,19 @@
-// package main
-// import "fmt"
+package main
+import "fmt"
 
 
 
 
 
-// func main() {
+func main() {
 
-// 	var a int32
-// 	var b float64
-// 	var c string
-// 	var d bool
+	var a int32
+	var b float64
+	var c string
+	var d bool
 
-// 	fmt.Println(a)
-// 	fmt.Println(b)
-// 	fmt.Println(c)
-// 	fmt.Println(d)
-// }
+	fmt.Println(a)
+	fmt.Println(b)
+	fmt.Println(c)
+	fmt.Println(d)
+}
